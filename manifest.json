@@ -1,0 +1,1 @@
+{"name": "Five Guys Master Order Calculator", "short_name": "Order Calculator", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f3f3f3", "theme_color": "#c8102e", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
